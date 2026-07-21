@@ -1,3 +1,21 @@
+# {
+#   "type": "service_account",
+#   "project_id": "council-prioritizer",
+#   "private_key_id": "0151cdf725e163983765a0114f111a6b6dc331d7",
+#   "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvwIBADANBgkqhkiG9w0BAQEFAASCBKkwggSlAgEAAoIBAQDD3R0uHU2W8CG/\nPjzMKLRf7bH+AlPKkWDJf69IpA/BFii1Hk47Fat6r8pOgTW+L+h0St9vpJavIj17\nnkVo637tQutb8+RmNh/FxdXhgCxAqMQd21F91dW40dG3csa7pCPXdJ41zQwBHif8\nVIqREfYRqL0OoaT7WPmMmGZ6zmUrDdLzajvzb4FieGlC4p7f+tcOp76VNtjCsoTt\n9s/vG/oMEgajqb1Y2AxhV7KQzUINW0B92dKVTehTKmGGQE+BWY6XxDecQkfbD/ip\nrpMKdu+zEU15pV2PN7l0nLS32xD8qbyBLH4uwxbhm7Axmstwu/v471HyNn+4WZBY\n7j2FaWnvAgMBAAECggEAT6MdFT326VMz9YWBxOUcChEkmQorNacMuoE/LQMAINs4\nrAPpfR6ffZ/yWx8wUec61eYHmWZLmmQKqbO9tx5hmmjmN5ogGOsS2iBJiYnK9HNq\nYlVleguy/ZXadoOliHAB3r3dAjUgF2hCi9d4C+pIqf9493UEFuqjdOYWbQJ0oh8j\njdiYeJMs82707/DM+KPG6ZRTM5GZ8WkFAEXqPU8BnNMJ18AzJJknXGAicIatFWOV\nov2eejTiejcv75gZAjbzxvE6ZMX9RMrEFqv8djd7pGJbI5nG2V9k84r1vOkA74hP\nEilDJqTK1czLPm4WkdxUelRC2eQPkdxEz2DSqz1pwQKBgQDp2AlgJfSGIW0Ix9Cf\n9Sm9f/Yi8gLn495/BeojJLYxRPkLdNCODOKHQyG6rUCNTfk2W359fWSnA45mBoI2\nQStnipEM3XgQMjPW1gDEblrj/9qi/pPxQHldHVwc+Ed0mBuZAZhxpJrv83Ysy9Tt\nrDfaMqsQO3eEuGR4/0G2bVYc4QKBgQDWa9sAApd9gEd3M9YWOrsfhRz9C3X8FO+I\np/OsIpuEeRTwlqIgqE8ioXVC9j5w3QE6jtjdGkLrzB7PbH1Zx0tx0xOzVrtdTWGC\nKZqe1PIS3kNNyEpl/BT3KNxNPK67sndiH1dH+sf/8GN4DKeG8HW8vXMoIPQESmd8\nZqgZMDoQzwKBgQDKZBLpRrB2juOh398vMq+nteLAqBnfvhdKdUIKnLGbvwiV48rF\nx10gmPfObDkck8oIQ/QchLTi4G8U2rlEX+9DNGkKa3yI+App/Nq5KJI+F6mRvSkq\nexUPhGO/JxwhS61HJlxcr4zx9RPo/ZoTAyVsEsJ/0BhHpJhBKRwk2kjXwQKBgQCC\nm9AagXmliK3/fiO6BqxU1tCBkqmbk2UU6LkU8T+pwddvdVHscplBjvfOghAmz3gg\nI0MV6xk4aG2cC4mPVkYuX1RwuTQH8Uqj7pOwjCWoOJrmlko7NQHQS6NlqMEGs/7k\nVhLkVW3eCJ+OUKb7Gx2cignLN8drlabTr/RU43t7IQKBgQC/gsoFDWH4rxsIvqEZ\nTNaFy0wXN1LMDaJd9SYtuuimdicsF0j+RveN8GaGPRVz1X6ZAXFhqUJm93Onz2Dy\n6VQIRRNuediFW8KWZCMFw4LIyZV4drCGW59XxKxNxsDQwisLReoXPLAwdhmndDVc\n5CL8Xap8LCSAAXdOx80BYHJqGA==\n-----END PRIVATE KEY-----\n",
+#   "client_email": "firebase-adminsdk-fbsvc@council-prioritizer.iam.gserviceaccount.com",
+#   "client_id": "109173779258447695266",
+#   "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+#   "token_uri": "https://oauth2.googleapis.com/token",
+#   "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+#   "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/firebase-adminsdk-fbsvc%40council-prioritizer.iam.gserviceaccount.com",
+#   "universe_domain": "googleapis.com"
+# }
+
+*.json
+*-firebase-adminsdk-*.json
+firebase-key.json
+
 # Environment variables
 .env
 .env.local

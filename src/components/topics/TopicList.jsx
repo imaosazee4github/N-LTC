@@ -77,7 +77,6 @@ export function TopicList() {
         </button>
       </div>
 
-      {/* Topic Cards */}
       <div className="space-y-3">
         {sortedTopics.length === 0 ? (
           <div className="text-center py-12 text-gray-400">
